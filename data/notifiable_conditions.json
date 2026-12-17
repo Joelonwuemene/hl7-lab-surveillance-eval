@@ -2,11 +2,11 @@
   "note": "Demo rule set for evaluation only, not any real jurisdiction's notifiable disease list.",
   "notifiable_organisms": [
     "Salmonella",
-    "Measles",
+    "Measles virus",
     "Mycobacterium tuberculosis",
     "Legionella",
-    "Hepatitis A",
-    "Influenza A",
+    "Hepatitis A virus",
+    "Influenza A virus",
     "Campylobacter",
     "Neisseria meningitidis",
     "Shigella"
