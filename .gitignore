@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- hl7-lab-surveillance-eval ---
+# Catch .env variants too (e.g. ".env.local", or a stray ".env  " with trailing
+# spaces, which the plain ".env" rule above does NOT match).
+.env*
+!.env.example

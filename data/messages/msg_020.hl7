@@ -1,0 +1,4 @@
+MSH|^~\&|SYNLAB^2.16.840.1.113883.3.999.102^ISO|Harborview Community Hospital Lab - East District^2.16.840.1.113883.3.999.102^ISO|ELR_RECEIVER^2.16.840.1.113883.3.999.1^ISO|SYNTHETIC_PUBLIC_HEALTH^2.16.840.1.113883.3.999.1^ISO|20261128140005-0800||ORU^R01^ORU_R01|SYN202611260020|T|2.5.1|||NE|NE|||||PHLabReport-NoAck^HL7^2.16.840.1.113883.9.11^ISO
+PID|1||SYN100740^^^SYNLAB&2.16.840.1.113883.3.999.102&ISO^MR||Penhallow^Greta^W^^^^L||19840808|F|||517 Saltmarsh Dr^^Harborview^OR^97005^USA^H||^PRN^PH^^1^555^5550120
+OBR|1|PLC720020^SYNEHR|FIL560020^SYNLAB|38379-4^Mycobacterium tuberculosis complex DNA [Presence] in Specimen by NAA with probe detection^LN|||202611260830|||||||202611261015||1234567890^Fennimore^Alistair^^^^^^NPI&2.16.840.1.113883.4.6&ISO||||||202611281400|||F
+OBX|1|CWE|38379-4^Mycobacterium tuberculosis complex DNA [Presence] in Specimen by NAA with probe detection^LN||260415000^Not detected^SCT||Not detected|N|||F|||202611260830
