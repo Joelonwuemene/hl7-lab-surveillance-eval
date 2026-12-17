@@ -81,6 +81,7 @@ Model: `claude-sonnet-5-5`, effort `high`, one run per configuration.
 
 | | Run 1 | Run 2 |
 |---|---|---|
+| Run performed (UTC) | 2026-12-17 17:39 | 2026-12-17 17:47 |
 | Fields correct | 156/160 (97.5%) | 160/160 on this test set |
 | Messages with every field correct | 16/20 | 20/20 |
 | `organism` | 16/20 | 20/20 |
@@ -109,7 +110,8 @@ A sample output for a public health officer, generated from run 2:
 - **The eval found an inconsistency in its own reference data before it found a
   model error.** Run 1's errors were a naming mismatch between two files the
   project wrote, not misread messages.
-- **The model copies naming from reference material in the prompt.** Any list
+- **In this run, the model used the names from the reference list in its
+  prompt.** Any list
   given to the model becomes part of what is being tested, and its wording has
   to match the labels.
 - **No notifiable result was missed in either run**, including the messy ones:
